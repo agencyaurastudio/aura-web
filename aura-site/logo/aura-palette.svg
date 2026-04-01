@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&amp;display=swap');
+    text { font-family: 'Inter', sans-serif; }
+    .title { font-size: 28px; font-weight: 800; letter-spacing: 0.08em; }
+    .subtitle { font-size: 13px; font-weight: 400; letter-spacing: 0.04em; }
+    .swatch-name { font-size: 12px; font-weight: 600; letter-spacing: 0.03em; }
+    .swatch-hex { font-size: 11px; font-weight: 400; opacity: 0.7; }
+    .swatch-role { font-size: 10px; font-weight: 400; opacity: 0.5; }
+    .section-label { font-size: 10px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }
+  </style>
+
+  <!-- Background -->
+  <rect width="960" height="540" fill="#0A0A0A"/>
+
+  <!-- Header -->
+  <text x="48" y="52" class="title" fill="#FFFFFF">AURA<tspan fill="#14B8A6">.</tspan></text>
+  <text x="48" y="74" class="subtitle" fill="#888888">Brand Color Palette</text>
+  <line x1="48" y1="92" x2="912" y2="92" stroke="#1A1A1A" stroke-width="1"/>
+
+  <!-- ===================== -->
+  <!-- PRIMARY — Accent Teal -->
+  <!-- ===================== -->
+  <text x="48" y="124" class="section-label" fill="#14B8A6">Primary — Accent</text>
+
+  <!-- Teal 600 -->
+  <rect x="48" y="138" width="140" height="90" rx="12" fill="#0D9488"/>
+  <text x="118" y="174" text-anchor="middle" class="swatch-name" fill="#FFFFFF">Teal 600</text>
+  <text x="118" y="190" text-anchor="middle" class="swatch-hex" fill="#FFFFFF">#0D9488</text>
+  <text x="118" y="218" text-anchor="middle" class="swatch-role" fill="#FFFFFF">CTA / Hover</text>
+
+  <!-- Teal 500 (Principal) -->
+  <rect x="204" y="138" width="140" height="90" rx="12" fill="#14B8A6"/>
+  <rect x="204" y="138" width="140" height="90" rx="12" fill="none" stroke="#2DD4BF" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="274" y="174" text-anchor="middle" class="swatch-name" fill="#042F2E">Teal 500</text>
+  <text x="274" y="190" text-anchor="middle" class="swatch-hex" fill="#042F2E">#14B8A6</text>
+  <text x="274" y="218" text-anchor="middle" class="swatch-role" fill="#042F2E">★ Principal</text>
+
+  <!-- Teal 400 -->
+  <rect x="360" y="138" width="140" height="90" rx="12" fill="#2DD4BF"/>
+  <text x="430" y="174" text-anchor="middle" class="swatch-name" fill="#042F2E">Teal 400</text>
+  <text x="430" y="190" text-anchor="middle" class="swatch-hex" fill="#042F2E">#2DD4BF</text>
+  <text x="430" y="218" text-anchor="middle" class="swatch-role" fill="#042F2E">Highlight / Glow</text>
+
+  <!-- Teal 900 -->
+  <rect x="516" y="138" width="140" height="90" rx="12" fill="#134E4A"/>
+  <text x="586" y="174" text-anchor="middle" class="swatch-name" fill="#99F6E4">Teal 900</text>
+  <text x="586" y="190" text-anchor="middle" class="swatch-hex" fill="#99F6E4">#134E4A</text>
+  <text x="586" y="218" text-anchor="middle" class="swatch-role" fill="#99F6E4">BG Subtle</text>
+
+  <!-- Teal 50 -->
+  <rect x="672" y="138" width="140" height="90" rx="12" fill="#F0FDFA"/>
+  <text x="742" y="174" text-anchor="middle" class="swatch-name" fill="#134E4A">Teal 50</text>
+  <text x="742" y="190" text-anchor="middle" class="swatch-hex" fill="#134E4A">#F0FDFA</text>
+  <text x="742" y="218" text-anchor="middle" class="swatch-role" fill="#134E4A">Light mode BG</text>
+
+  <!-- ===================== -->
+  <!-- NEUTRALS — Dark Mode  -->
+  <!-- ===================== -->
+  <text x="48" y="280" class="section-label" fill="#888888">Neutrals — Dark Mode</text>
+
+  <!-- Black -->
+  <rect x="48" y="294" width="110" height="90" rx="12" fill="#0A0A0A" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="103" y="330" text-anchor="middle" class="swatch-name" fill="#FFFFFF">Black</text>
+  <text x="103" y="346" text-anchor="middle" class="swatch-hex" fill="#FFFFFF">#0A0A0A</text>
+  <text x="103" y="374" text-anchor="middle" class="swatch-role" fill="#FFFFFF">Background</text>
+
+  <!-- Surface -->
+  <rect x="174" y="294" width="110" height="90" rx="12" fill="#111111" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="229" y="330" text-anchor="middle" class="swatch-name" fill="#FFFFFF">Surface</text>
+  <text x="229" y="346" text-anchor="middle" class="swatch-hex" fill="#FFFFFF">#111111</text>
+  <text x="229" y="374" text-anchor="middle" class="swatch-role" fill="#FFFFFF">Cards</text>
+
+  <!-- Border -->
+  <rect x="300" y="294" width="110" height="90" rx="12" fill="#1A1A1A"/>
+  <text x="355" y="330" text-anchor="middle" class="swatch-name" fill="#AAAAAA">Border</text>
+  <text x="355" y="346" text-anchor="middle" class="swatch-hex" fill="#AAAAAA">#1A1A1A</text>
+  <text x="355" y="374" text-anchor="middle" class="swatch-role" fill="#AAAAAA">Dividers</text>
+
+  <!-- Gray 500 -->
+  <rect x="426" y="294" width="110" height="90" rx="12" fill="#888888"/>
+  <text x="481" y="330" text-anchor="middle" class="swatch-name" fill="#0A0A0A">Gray 500</text>
+  <text x="481" y="346" text-anchor="middle" class="swatch-hex" fill="#0A0A0A">#888888</text>
+  <text x="481" y="374" text-anchor="middle" class="swatch-role" fill="#0A0A0A">Muted text</text>
+
+  <!-- Gray 300 -->
+  <rect x="552" y="294" width="110" height="90" rx="12" fill="#AAAAAA"/>
+  <text x="607" y="330" text-anchor="middle" class="swatch-name" fill="#0A0A0A">Gray 300</text>
+  <text x="607" y="346" text-anchor="middle" class="swatch-hex" fill="#0A0A0A">#AAAAAA</text>
+  <text x="607" y="374" text-anchor="middle" class="swatch-role" fill="#0A0A0A">Body text</text>
+
+  <!-- White -->
+  <rect x="678" y="294" width="110" height="90" rx="12" fill="#FFFFFF"/>
+  <text x="733" y="330" text-anchor="middle" class="swatch-name" fill="#0A0A0A">White</text>
+  <text x="733" y="346" text-anchor="middle" class="swatch-hex" fill="#0A0A0A">#FFFFFF</text>
+  <text x="733" y="374" text-anchor="middle" class="swatch-role" fill="#0A0A0A">Headings</text>
+
+  <!-- Off-white -->
+  <rect x="804" y="294" width="110" height="90" rx="12" fill="#E5E5E5"/>
+  <text x="859" y="330" text-anchor="middle" class="swatch-name" fill="#0A0A0A">Off-white</text>
+  <text x="859" y="346" text-anchor="middle" class="swatch-hex" fill="#0A0A0A">#E5E5E5</text>
+  <text x="859" y="374" text-anchor="middle" class="swatch-role" fill="#0A0A0A">Paragraphs</text>
+
+  <!-- ===================== -->
+  <!-- GRADIENT BAR          -->
+  <!-- ===================== -->
+  <text x="48" y="432" class="section-label" fill="#14B8A6">Gradient — Brand</text>
+
+  <defs>
+    <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="50%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Brand gradient -->
+  <rect x="48" y="446" width="400" height="40" rx="10" fill="url(#brandGrad)"/>
+  <text x="248" y="471" text-anchor="middle" class="swatch-name" fill="#042F2E">#0D9488 → #14B8A6</text>
+  <text x="248" y="498" text-anchor="middle" class="swatch-role" fill="#888888">CTAs, Logo, Accent Elements</text>
+
+  <!-- Glow gradient -->
+  <rect x="480" y="446" width="432" height="40" rx="10" fill="url(#glowGrad)"/>
+  <text x="696" y="471" text-anchor="middle" class="swatch-name" fill="#042F2E">#0D9488 → #14B8A6 → #2DD4BF</text>
+  <text x="696" y="498" text-anchor="middle" class="swatch-role" fill="#888888">Glow Effects, Hover States, Highlights</text>
+
+  <!-- Footer -->
+  <line x1="48" y1="520" x2="912" y2="520" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="912" y="535" text-anchor="end" class="swatch-role" fill="#555555">Agência AURA — Brand Guidelines v1.0</text>
+</svg>
