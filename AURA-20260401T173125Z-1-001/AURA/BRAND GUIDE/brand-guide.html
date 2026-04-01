@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURA — Brand Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0A0A0A;
+      --surface: #111111;
+      --surface-2: #171717;
+      --border: #1E1E1E;
+      --border-light: #2A2A2A;
+      --white: #FFFFFF;
+      --text: #E5E5E5;
+      --text-muted: #888888;
+      --text-dim: #555555;
+      --accent: #14B8A6;
+      --accent-dark: #0D9488;
+      --accent-light: #2DD4BF;
+      --accent-deep: #134E4A;
+      --accent-pale: #F0FDFA;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* ============================
+       LAYOUT
+    ============================ */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    section {
+      padding: 80px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    /* ============================
+       HEADER / COVER
+    ============================ */
+    .cover {
+      min-height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 100px 32px 80px;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cover::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(20,184,166,0.06) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .cover-logo {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      justify-content: center;
+      margin-bottom: 32px;
+    }
+
+    .cover-logo svg {
+      width: 56px;
+      height: 56px;
+    }
+
+    .cover-logo span {
+      font-family: 'Sora', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      color: var(--white);
+    }
+
+    .cover-logo .dot {
+      color: var(--accent);
+    }
+
+    .cover h1 {
+      font-family: 'Sora', sans-serif;
+      font-size: clamp(1rem, 2vw, 1.3rem);
+      font-weight: 400;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .cover p {
+      color: var(--text-dim);
+      font-size: 0.875rem;
+      letter-spacing: 0.05em;
+    }
+
+    /* ============================
+       SECTION HEADERS
+    ============================ */
+    .section-num {
+      font-family: 'Sora', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-num::before {
+      content: '';
+      width: 20px;
+      height: 1.5px;
+      background: var(--accent);
+    }
+
+    .section-title {
+      font-family: 'Sora', sans-serif;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+
+    .section-desc {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      max-width: 560px;
+      line-height: 1.7;
+      margin-bottom: 48px;
+    }
+
+    /* ============================
+       01 — LOGO
+    ============================ */
+    .logo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-bottom: 48px;
+    }
+
+    .logo-card {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 48px 32px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      min-height: 200px;
+      transition: border-color 0.3s ease;
+    }
+
+    .logo-card:hover {
+      border-color: var(--border-light);
+    }
+
+    .logo-card.dark {
+      background: var(--surface);
+    }
+
+    .logo-card.light {
+      background: #F5F5F5;
+    }
+
+    .logo-card.teal-bg {
+      background: var(--accent-deep);
+    }
+
+    .logo-card svg {
+      width: 48px;
+      height: 48px;
+    }
+
+    .logo-card .wordmark {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-card .wordmark-text {
+      font-family: 'Sora', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+    }
+
+    .logo-card-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      margin-top: 8px;
+    }
+
+    .logo-card.light .logo-card-label {
+      color: #999;
+    }
+
+    .logo-rules {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+      margin-top: 48px;
+    }
+
+    .logo-rule {
+      padding: 20px 0;
+    }
+
+    .logo-rule h4 {
+      font-family: 'Sora', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+
+    .logo-rule p {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* ============================
+       02 — PALETA
+    ============================ */
+    .color-group {
+      margin-bottom: 48px;
+    }
+
+    .color-group-title {
+      font-family: 'Sora', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      margin-bottom: 16px;
+    }
+
+    .color-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 12px;
+    }
+
+    .color-swatch {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      transition: transform 0.2s ease;
+    }
+
+    .color-swatch:hover {
+      transform: translateY(-2px);
+    }
+
+    .color-swatch-block {
+      height: 80px;
+      position: relative;
+    }
+
+    .color-swatch-block.primary-tag::after {
+      content: '★ Primary';
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      font-size: 0.6rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      background: rgba(0,0,0,0.3);
+      color: white;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    .color-swatch-info {
+      padding: 12px 14px;
+      background: var(--surface);
+    }
+
+    .color-swatch-name {
+      font-family: 'Sora', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 2px;
+    }
+
+    .color-swatch-hex {
+      font-family: 'DM Sans', monospace;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      letter-spacing: 0.03em;
+    }
+
+    .color-swatch-use {
+      font-size: 0.68rem;
+      color: var(--text-dim);
+      margin-top: 4px;
+    }
+
+    .gradient-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .gradient-card {
+      border-radius: 12px;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      padding: 0 24px;
+      position: relative;
+      border: 1px solid var(--border);
+    }
+
+    .gradient-label {
+      font-family: 'Sora', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: white;
+      letter-spacing: 0.03em;
+    }
+
+    .gradient-code {
+      position: absolute;
+      right: 16px;
+      font-size: 0.65rem;
+      color: rgba(255,255,255,0.6);
+      font-family: 'DM Sans', monospace;
+    }
+
+    /* ============================
+       03 — TIPOGRAFIA
+    ============================ */
+    .type-showcase {
+      margin-bottom: 56px;
+    }
+
+    .type-header {
+      display: flex;
+      align-items: baseline;
+      gap: 16px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .type-font-name {
+      font-family: 'Sora', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+    .type-font-role {
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      background: var(--accent-deep);
+      padding: 3px 10px;
+      border-radius: 4px;
+    }
+
+    .type-font-source {
+      font-size: 0.72rem;
+      color: var(--text-dim);
+    }
+
+    .type-specimen {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 40px;
+      margin-top: 20px;
+      background: var(--surface);
+    }
+
+    .type-alphabet {
+      font-size: 2rem;
+      letter-spacing: 0.04em;
+      color: var(--white);
+      margin-bottom: 8px;
+      line-height: 1.3;
+      word-break: break-all;
+    }
+
+    .type-alphabet-lower {
+      font-size: 1.8rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      letter-spacing: 0.04em;
+      word-break: break-all;
+    }
+
+    .type-numbers {
+      font-size: 1.4rem;
+      color: var(--text-dim);
+      letter-spacing: 0.06em;
+      margin-bottom: 24px;
+    }
+
+    .type-weights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0;
+      margin-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .type-weight-item {
+      flex: 1;
+      min-width: 120px;
+      padding: 20px 16px;
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .type-weight-item:last-child {
+      border-right: none;
+    }
+
+    .type-weight-demo {
+      font-size: 1.6rem;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+
+    .type-weight-label {
+      font-size: 0.65rem;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    /* Type Scale */
+    .type-scale {
+      margin-top: 48px;
+    }
+
+    .type-scale-title {
+      font-family: 'Sora', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 24px;
+    }
+
+    .scale-row {
+      display: flex;
+      align-items: baseline;
+      gap: 24px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .scale-row:last-child {
+      border-bottom: none;
+    }
+
+    .scale-meta {
+      min-width: 160px;
+      flex-shrink: 0;
+    }
+
+    .scale-name {
+      font-family: 'Sora', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.05em;
+    }
+
+    .scale-specs {
+      font-size: 0.65rem;
+      color: var(--text-dim);
+      margin-top: 2px;
+      font-family: 'DM Sans', monospace;
+    }
+
+    .scale-demo {
+      color: var(--white);
+      flex: 1;
+    }
+
+    /* Pairing */
+    .pairing-demo {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 48px;
+      margin-top: 48px;
+      background: var(--surface);
+    }
+
+    .pairing-demo .pairing-label {
+      font-family: 'Sora', sans-serif;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .pairing-demo h3 {
+      font-family: 'Sora', sans-serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--white);
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+
+    .pairing-demo p {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 1rem;
+      color: var(--text-muted);
+      line-height: 1.75;
+      max-width: 600px;
+    }
+
+    .pairing-demo .pairing-cta {
+      display: inline-block;
+      margin-top: 24px;
+      font-family: 'Sora', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--bg);
+      background: var(--accent);
+      padding: 12px 28px;
+      border-radius: 8px;
+      letter-spacing: 0.02em;
+    }
+
+    /* ============================
+       04 — USO / GUIDELINES
+    ============================ */
+    .usage-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .usage-card {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      background: var(--surface);
+    }
+
+    .usage-card h4 {
+      font-family: 'Sora', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .usage-card ul {
+      list-style: none;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.8;
+    }
+
+    .usage-card ul li::before {
+      content: '→ ';
+      color: var(--accent);
+    }
+
+    .do-dont {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 32px;
+    }
+
+    .do-card, .dont-card {
+      border-radius: 12px;
+      padding: 24px;
+      font-size: 0.82rem;
+      line-height: 1.7;
+    }
+
+    .do-card {
+      background: rgba(20,184,166,0.06);
+      border: 1px solid rgba(20,184,166,0.15);
+      color: var(--accent-light);
+    }
+
+    .dont-card {
+      background: rgba(239,68,68,0.04);
+      border: 1px solid rgba(239,68,68,0.12);
+      color: #F87171;
+    }
+
+    .do-card h5, .dont-card h5 {
+      font-family: 'Sora', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      letter-spacing: 0.05em;
+    }
+
+    /* ============================
+       FOOTER
+    ============================ */
+    .guide-footer {
+      padding: 48px 0;
+      text-align: center;
+    }
+
+    .guide-footer p {
+      font-size: 0.75rem;
+      color: var(--text-dim);
+      letter-spacing: 0.03em;
+    }
+
+    .guide-footer span {
+      color: var(--accent);
+    }
+
+    /* ============================
+       NAV (sticky TOC)
+    ============================ */
+    .toc {
+      position: fixed;
+      top: 50%;
+      right: 24px;
+      transform: translateY(-50%);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 100;
+    }
+
+    .toc a {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--border-light);
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+
+    .toc a:hover,
+    .toc a.active {
+      background: var(--accent);
+      box-shadow: 0 0 8px rgba(20,184,166,0.4);
+      transform: scale(1.3);
+    }
+
+    /* ============================
+       RESPONSIVE
+    ============================ */
+    @media (max-width: 768px) {
+      section { padding: 56px 0; }
+      .type-specimen { padding: 24px; }
+      .type-alphabet { font-size: 1.3rem; }
+      .type-alphabet-lower { font-size: 1.1rem; }
+      .type-weight-item { min-width: 90px; padding: 14px 10px; }
+      .type-weight-demo { font-size: 1.2rem; }
+      .scale-row { flex-direction: column; gap: 4px; }
+      .scale-meta { min-width: auto; }
+      .do-dont { grid-template-columns: 1fr; }
+      .pairing-demo { padding: 28px; }
+      .pairing-demo h3 { font-size: 1.4rem; }
+      .toc { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOC dots -->
+  <nav class="toc">
+    <a href="#logo" title="Logo"></a>
+    <a href="#palette" title="Paleta"></a>
+    <a href="#typography" title="Tipografia"></a>
+    <a href="#usage" title="Uso"></a>
+  </nav>
+
+  <!-- COVER -->
+  <header class="cover">
+    <div>
+      <div class="cover-logo">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="covGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#0D9488"/>
+              <stop offset="100%" stop-color="#14B8A6"/>
+            </linearGradient>
+          </defs>
+          <path d="M32 8 C16 8 6 20 6 34 C6 44 12 52 22 56" stroke="url(#covGrad)" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+          <path d="M32 16 C20 16 12 26 12 34 C12 44 20 52 32 52 C44 52 52 44 52 34" stroke="url(#covGrad)" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="52" cy="34" r="3.5" fill="#14B8A6"/>
+          <path d="M32 28 C28 28 24 30 24 34 C24 38 28 42 32 42" stroke="url(#covGrad)" stroke-width="2.5" stroke-linecap="round" opacity="0.3"/>
+        </svg>
+        <span>AURA<span class="dot">.</span></span>
+      </div>
+      <h1>Brand Guide</h1>
+      <p>v1.0 — Junho 2025</p>
+    </div>
+  </header>
+
+  <!-- 01 — LOGO -->
+  <section id="logo">
+    <div class="container">
+      <div class="section-num">01 — Logo</div>
+      <h2 class="section-title">Marca e variações</h2>
+      <p class="section-desc">O ícone AURA é formado por três arcos concêntricos — representando aura, ondas e fluidez. O ponto de energia na ponta simboliza impacto e precisão digital.</p>
+
+      <div class="logo-grid">
+        <!-- Teal on Dark -->
+        <div class="logo-card dark">
+          <div class="wordmark">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs><linearGradient id="g1" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0D9488"/><stop offset="100%" stop-color="#14B8A6"/></linearGradient></defs>
+              <path d="M32 8 C16 8 6 20 6 34 C6 44 12 52 22 56" stroke="url(#g1)" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+              <path d="M32 16 C20 16 12 26 12 34 C12 44 20 52 32 52 C44 52 52 44 52 34" stroke="url(#g1)" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="52" cy="34" r="3.5" fill="#14B8A6"/>
+              <path d="M32 28 C28 28 24 30 24 34 C24 38 28 42 32 42" stroke="url(#g1)" stroke-width="2.5" stroke-linecap="round" opacity="0.3"/>
+            </svg>
+            <span class="wordmark-text" style="color:#fff">AURA<span style="color:#14B8A6">.</span></span>
+          </div>
+          <span class="logo-card-label">Principal — fundo escuro</span>
+        </div>
+
+        <!-- White on Dark -->
+        <div class="logo-card dark">
+          <div class="wordmark">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M32 8 C16 8 6 20 6 34 C6 44 12 52 22 56" stroke="#FFF" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+              <path d="M32 16 C20 16 12 26 12 34 C12 44 20 52 32 52 C44 52 52 44 52 34" stroke="#FFF" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="52" cy="34" r="3.5" fill="#FFF"/>
+              <path d="M32 28 C28 28 24 30 24 34 C24 38 28 42 32 42" stroke="#FFF" stroke-width="2.5" stroke-linecap="round" opacity="0.3"/>
+            </svg>
+            <span class="wordmark-text" style="color:#fff">AURA<span style="color:#fff">.</span></span>
+          </div>
+          <span class="logo-card-label">Monocromática branca</span>
+        </div>
+
+        <!-- Black on Light -->
+        <div class="logo-card light">
+          <div class="wordmark">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M32 8 C16 8 6 20 6 34 C6 44 12 52 22 56" stroke="#0A0A0A" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+              <path d="M32 16 C20 16 12 26 12 34 C12 44 20 52 32 52 C44 52 52 44 52 34" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="52" cy="34" r="3.5" fill="#0A0A0A"/>
+              <path d="M32 28 C28 28 24 30 24 34 C24 38 28 42 32 42" stroke="#0A0A0A" stroke-width="2.5" stroke-linecap="round" opacity="0.3"/>
+            </svg>
+            <span class="wordmark-text" style="color:#0A0A0A">AURA<span style="color:#0A0A0A">.</span></span>
+          </div>
+          <span class="logo-card-label">Monocromática preta</span>
+        </div>
+
+        <!-- Teal on Teal BG -->
+        <div class="logo-card teal-bg">
+          <div class="wordmark">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M32 8 C16 8 6 20 6 34 C6 44 12 52 22 56" stroke="#FFF" stroke-width="3" stroke-linecap="round" opacity="0.3"/>
+              <path d="M32 16 C20 16 12 26 12 34 C12 44 20 52 32 52 C44 52 52 44 52 34" stroke="#FFF" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="52" cy="34" r="3.5" fill="#FFF"/>
+              <path d="M32 28 C28 28 24 30 24 34 C24 38 28 42 32 42" stroke="#FFF" stroke-width="2.5" stroke-linecap="round" opacity="0.3"/>
+            </svg>
+            <span class="wordmark-text" style="color:#fff">AURA<span style="color:rgba(255,255,255,0.6)">.</span></span>
+          </div>
+          <span class="logo-card-label" style="color:rgba(255,255,255,0.4)">Sobre fundo accent</span>
+        </div>
+      </div>
+
+      <!-- Icon-only grid -->
+      <div class="color-group-title" style="margin-top:48px">Ícone isolado</div>
+      <div class="logo-grid" style="grid-template-columns: repeat(3, 1fr);">
+        <div class="logo-card dark" style="min-height:140px">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:40px;height:40px">
+            <defs><linearGradient id="g2" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0D9488"/><stop offset="100%" stop-color="#14B8A6"/></linearGradient></defs>
+            <path d="M32 8 C16 8 6 20 6 34 C6 44 12 52 22 56" stroke="url(#g2)" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+            <path d="M32 16 C20 16 12 26 12 34 C12 44 20 52 32 52 C44 52 52 44 52 34" stroke="url(#g2)" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="52" cy="34" r="3.5" fill="#14B8A6"/>
+            <path d="M32 28 C28 28 24 30 24 34 C24 38 28 42 32 42" stroke="url(#g2)" stroke-width="2.5" stroke-linecap="round" opacity="0.3"/>
+          </svg>
+          <span class="logo-card-label">Teal</span>
+        </div>
+        <div class="logo-card dark" style="min-height:140px">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:40px;height:40px">
+            <path d="M32 8 C16 8 6 20 6 34 C6 44 12 52 22 56" stroke="#FFF" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+            <path d="M32 16 C20 16 12 26 12 34 C12 44 20 52 32 52 C44 52 52 44 52 34" stroke="#FFF" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="52" cy="34" r="3.5" fill="#FFF"/>
+            <path d="M32 28 C28 28 24 30 24 34 C24 38 28 42 32 42" stroke="#FFF" stroke-width="2.5" stroke-linecap="round" opacity="0.3"/>
+          </svg>
+          <span class="logo-card-label">Branco</span>
+        </div>
+        <div class="logo-card light" style="min-height:140px">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:40px;height:40px">
+            <path d="M32 8 C16 8 6 20 6 34 C6 44 12 52 22 56" stroke="#0A0A0A" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+            <path d="M32 16 C20 16 12 26 12 34 C12 44 20 52 32 52 C44 52 52 44 52 34" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="52" cy="34" r="3.5" fill="#0A0A0A"/>
+            <path d="M32 28 C28 28 24 30 24 34 C24 38 28 42 32 42" stroke="#0A0A0A" stroke-width="2.5" stroke-linecap="round" opacity="0.3"/>
+          </svg>
+          <span class="logo-card-label">Preto</span>
+        </div>
+      </div>
+
+      <!-- Rules -->
+      <div class="logo-rules">
+        <div class="logo-rule">
+          <h4>Área de proteção</h4>
+          <p>Manter distância mínima equivalente à altura do ícone ao redor da marca.</p>
+        </div>
+        <div class="logo-rule">
+          <h4>Tamanho mínimo</h4>
+          <p>Ícone: 16px. Logo completa: 80px de largura. Abaixo disso, usar só o ícone.</p>
+        </div>
+        <div class="logo-rule">
+          <h4>Não distorcer</h4>
+          <p>Nunca esticar, rotacionar ou alterar proporções. O SVG é escalável — use-o.</p>
+        </div>
+        <div class="logo-rule">
+          <h4>Contraste</h4>
+          <p>Garantir contraste mínimo 4.5:1 entre logo e fundo. Na dúvida, use monocromática.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 — PALETA -->
+  <section id="palette">
+    <div class="container">
+      <div class="section-num">02 — Paleta de Cores</div>
+      <h2 class="section-title">Cores da marca</h2>
+      <p class="section-desc">Sistema minimalista: preto + branco + cinza com accent teal. A cor accent carrega toda a personalidade — use com intenção, nunca decoração.</p>
+
+      <!-- Accent -->
+      <div class="color-group">
+        <div class="color-group-title">Accent — Teal</div>
+        <div class="color-row">
+          <div class="color-swatch">
+            <div class="color-swatch-block" style="background:#0D9488"></div>
+            <div class="color-swatch-info">
+              <div class="color-swatch-name">Teal 600</div>
+              <div class="color-swatch-hex">#0D9488</div>
+              <div class="color-swatch-use">CTA hover, bordas ativas</div>
+            </div>
+          </div>
+          <div class="color-swatch">
+            <div class="color-swatch-block primary-tag" style="background:#14B8A6"></div>
+            <div class="color-swatch-info">
+              <div class="color-swatch-name">Teal 500</div>
+              <div class="color-swatch-hex">#14B8A6</div>
+              <div class="color-swatch-use">Cor principal, CTAs, ícones</div>
+            </div>
+          </div>
+          <div class="color-swatch">
+            <div class="color-swatch-block" style="background:#2DD4BF"></div>
+            <div class="color-swatch-info">
+              <div class="color-swatch-name">Teal 400</div>
+              <div class="color-swatch-hex">#2DD4BF</div>
+              <div class="color-swatch-use">Highlights, glow, links</div>
+            </div>
+          </div>
+          <div class="color-swatch">
+            <div class="color-swatch-block" style="background:#134E4A"></div>
+            <div class="color-swatch-info">
+              <div class="color-swatch-name">Teal 900</div>
+              <div class="color-swatch-hex">#134E4A</div>
+              <div class="color-swatch-use">Background sutil, badges</div>
+            </div>
+          </div>
+          <div class="color-swatch">
+            <div class="color-swatch-block" style="background:#F0FDFA"></div>
+            <div class="color-swatch-info">
+              <div class="color-swatch-name">Teal 50</div>
+              <div class="color-swatch-hex">#F0FDFA</div>
+              <div class="color-swatch-use">BG modo claro (futuro)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Neutrals -->
+      <div class="color-group">
+        <div class="color-group-title">Neutros — Dark Mode</div>
+        <div class="color-row">
+          <div class="color-swatch">
+            <div class="color-swatch-block" style="background:#0A0A0A"></div>
+            <div class="color-swatch-info">
+              <div class="color-swatch-name">Black</div>
+              <div class="color-swatch-hex">#0A0A0A</div>
+              <div class="color-swatch-use">Background principal</div>
+            </div>
+          </div>
+          <div class="color-swatch">
+            <div class="color-swatch-block" style="background:#111111"></div>
+            <div class="color-swatch-info">
+              <div class="color-swatch-name">Surface</div>
+              <div class="color-swatch-hex">#111111</div>
+              <div class="color-swatch-use">Cards, containers</div>
+            </div>
+          </div>
+          <div class="color-swatch">
+            <div class="color-swatch-block" style="background:#1A1A1A"></div>
+            <div class="color-swatch-info">
+              <div class="color-swatch-name">Border</div>
+              <div class="color-swatch-hex">#1A1A1A</div>
+              <div class="color-swatch-use">Divisores, bordas</div>
+            </div>
+          </div>
+          <div class="color-swatch">
+            <div class="color-swatch-block" style="background:#888888"></div>
+            <div class="color-swatch-info">
+              <div class="color-swatch-name">Gray 500</div>
+              <div class="color-swatch-hex">#888888</div>
+              <div class="color-swatch-use">Texto secundário</div>
+            </div>
+          </div>
+          <div class="color-swatch">
+            <div class="color-swatch-block" style="background:#E5E5E5"></div>
+            <div class="color-swatch-info">
+              <div class="color-swatch-name">Off-white</div>
+              <div class="color-swatch-hex">#E5E5E5</div>
+              <div class="color-swatch-use">Corpo de texto</div>
+            </div>
+          </div>
+          <div class="color-swatch">
+            <div class="color-swatch-block" style="background:#FFFFFF; border:1px solid #E5E5E5"></div>
+            <div class="color-swatch-info">
+              <div class="color-swatch-name">White</div>
+              <div class="color-swatch-hex">#FFFFFF</div>
+              <div class="color-swatch-use">Headings, destaques</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gradients -->
+      <div class="color-group">
+        <div class="color-group-title">Gradientes</div>
+        <div class="gradient-row">
+          <div class="gradient-card" style="background:linear-gradient(135deg, #0D9488, #14B8A6)">
+            <span class="gradient-label">Brand</span>
+            <span class="gradient-code">#0D9488 → #14B8A6</span>
+          </div>
+          <div class="gradient-card" style="background:linear-gradient(135deg, #0D9488, #14B8A6, #2DD4BF)">
+            <span class="gradient-label">Glow</span>
+            <span class="gradient-code">#0D9488 → #14B8A6 → #2DD4BF</span>
+          </div>
+          <div class="gradient-card" style="background:linear-gradient(135deg, #0A0A0A, #111111, #1A1A1A)">
+            <span class="gradient-label">Surface</span>
+            <span class="gradient-code">#0A0A0A → #111 → #1A1A1A</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 — TIPOGRAFIA -->
+  <section id="typography">
+    <div class="container">
+      <div class="section-num">03 — Tipografia</div>
+      <h2 class="section-title">Tipo e escala</h2>
+      <p class="section-desc">Dois pesos visuais: Sora nos headings traz personalidade geométrica e fluida; DM Sans no corpo garante legibilidade e suavidade.</p>
+
+      <!-- Sora -->
+      <div class="type-showcase">
+        <div class="type-header">
+          <span class="type-font-name">Sora</span>
+          <span class="type-font-role">Headings</span>
+          <span class="type-font-source">Google Fonts — 400 a 800</span>
+        </div>
+        <div class="type-specimen">
+          <div class="type-alphabet" style="font-family:'Sora',sans-serif; font-weight:700">ABCDEFGHIJKLMNOPQRSTUVWXYZ</div>
+          <div class="type-alphabet-lower" style="font-family:'Sora',sans-serif; font-weight:500">abcdefghijklmnopqrstuvwxyz</div>
+          <div class="type-numbers" style="font-family:'Sora',sans-serif; font-weight:400">0123456789 !@#$%& ( ) — . ,</div>
+          <div class="type-weights">
+            <div class="type-weight-item">
+              <div class="type-weight-demo" style="font-family:'Sora',sans-serif; font-weight:400">Aa</div>
+              <div class="type-weight-label">Regular 400</div>
+            </div>
+            <div class="type-weight-item">
+              <div class="type-weight-demo" style="font-family:'Sora',sans-serif; font-weight:500">Aa</div>
+              <div class="type-weight-label">Medium 500</div>
+            </div>
+            <div class="type-weight-item">
+              <div class="type-weight-demo" style="font-family:'Sora',sans-serif; font-weight:600">Aa</div>
+              <div class="type-weight-label">SemiBold 600</div>
+            </div>
+            <div class="type-weight-item">
+              <div class="type-weight-demo" style="font-family:'Sora',sans-serif; font-weight:700">Aa</div>
+              <div class="type-weight-label">Bold 700</div>
+            </div>
+            <div class="type-weight-item">
+              <div class="type-weight-demo" style="font-family:'Sora',sans-serif; font-weight:800">Aa</div>
+              <div class="type-weight-label">ExtraBold 800</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DM Sans -->
+      <div class="type-showcase">
+        <div class="type-header">
+          <span class="type-font-name" style="font-family:'DM Sans',sans-serif">DM Sans</span>
+          <span class="type-font-role">Body</span>
+          <span class="type-font-source">Google Fonts — 300 a 700</span>
+        </div>
+        <div class="type-specimen">
+          <div class="type-alphabet" style="font-family:'DM Sans',sans-serif; font-weight:700">ABCDEFGHIJKLMNOPQRSTUVWXYZ</div>
+          <div class="type-alphabet-lower" style="font-family:'DM Sans',sans-serif; font-weight:400">abcdefghijklmnopqrstuvwxyz</div>
+          <div class="type-numbers" style="font-family:'DM Sans',sans-serif; font-weight:400">0123456789 !@#$%& ( ) — . ,</div>
+          <div class="type-weights">
+            <div class="type-weight-item">
+              <div class="type-weight-demo" style="font-family:'DM Sans',sans-serif; font-weight:300">Aa</div>
+              <div class="type-weight-label">Light 300</div>
+            </div>
+            <div class="type-weight-item">
+              <div class="type-weight-demo" style="font-family:'DM Sans',sans-serif; font-weight:400">Aa</div>
+              <div class="type-weight-label">Regular 400</div>
+            </div>
+            <div class="type-weight-item">
+              <div class="type-weight-demo" style="font-family:'DM Sans',sans-serif; font-weight:500">Aa</div>
+              <div class="type-weight-label">Medium 500</div>
+            </div>
+            <div class="type-weight-item">
+              <div class="type-weight-demo" style="font-family:'DM Sans',sans-serif; font-weight:600">Aa</div>
+              <div class="type-weight-label">SemiBold 600</div>
+            </div>
+            <div class="type-weight-item">
+              <div class="type-weight-demo" style="font-family:'DM Sans',sans-serif; font-weight:700">Aa</div>
+              <div class="type-weight-label">Bold 700</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Type Scale -->
+      <div class="type-scale">
+        <div class="type-scale-title">Escala tipográfica</div>
+
+        <div class="scale-row">
+          <div class="scale-meta">
+            <div class="scale-name">Display</div>
+            <div class="scale-specs">Sora 800 · clamp(3.5rem, 10vw, 7.5rem) · -0.04em</div>
+          </div>
+          <div class="scale-demo" style="font-family:'Sora',sans-serif; font-weight:800; font-size:3rem; letter-spacing:-0.04em; line-height:1; color:var(--white)">AURA</div>
+        </div>
+
+        <div class="scale-row">
+          <div class="scale-meta">
+            <div class="scale-name">H1 — Section Title</div>
+            <div class="scale-specs">Sora 700 · clamp(2rem, 4vw, 3rem) · -0.02em</div>
+          </div>
+          <div class="scale-demo" style="font-family:'Sora',sans-serif; font-weight:700; font-size:2rem; letter-spacing:-0.02em; line-height:1.15; color:var(--white)">Criamos experiências digitais</div>
+        </div>
+
+        <div class="scale-row">
+          <div class="scale-meta">
+            <div class="scale-name">H2 — Card Title</div>
+            <div class="scale-specs">Sora 700 · 1.4rem</div>
+          </div>
+          <div class="scale-demo" style="font-family:'Sora',sans-serif; font-weight:700; font-size:1.4rem; line-height:1.3; color:var(--white)">Design de Interfaces</div>
+        </div>
+
+        <div class="scale-row">
+          <div class="scale-meta">
+            <div class="scale-name">H3 — Subtitle</div>
+            <div class="scale-specs">Sora 600 · 1.15rem</div>
+          </div>
+          <div class="scale-demo" style="font-family:'Sora',sans-serif; font-weight:600; font-size:1.15rem; line-height:1.3; color:var(--white)">Processo criativo transparente</div>
+        </div>
+
+        <div class="scale-row">
+          <div class="scale-meta">
+            <div class="scale-name">Label</div>
+            <div class="scale-specs">Sora 600 · 0.75rem · uppercase · 0.15em</div>
+          </div>
+          <div class="scale-demo" style="font-family:'Sora',sans-serif; font-weight:600; font-size:0.75rem; letter-spacing:0.15em; text-transform:uppercase; color:var(--accent)">Nossos serviços</div>
+        </div>
+
+        <div class="scale-row">
+          <div class="scale-meta">
+            <div class="scale-name">Body</div>
+            <div class="scale-specs">DM Sans 400 · 1rem · 1.7 line-height</div>
+          </div>
+          <div class="scale-demo" style="font-family:'DM Sans',sans-serif; font-weight:400; font-size:1rem; line-height:1.7; color:var(--text-muted)">Transformamos ideias em experiências digitais memoráveis, combinando design de alto impacto com tecnologia de ponta.</div>
+        </div>
+
+        <div class="scale-row">
+          <div class="scale-meta">
+            <div class="scale-name">Body Small</div>
+            <div class="scale-specs">DM Sans 400 · 0.875rem</div>
+          </div>
+          <div class="scale-demo" style="font-family:'DM Sans',sans-serif; font-weight:400; font-size:0.875rem; line-height:1.6; color:var(--text-dim)">Sites, apps, branding e estratégia digital para empresas que querem se destacar.</div>
+        </div>
+
+        <div class="scale-row">
+          <div class="scale-meta">
+            <div class="scale-name">Caption</div>
+            <div class="scale-specs">DM Sans 500 · 0.72rem</div>
+          </div>
+          <div class="scale-demo" style="font-family:'DM Sans',sans-serif; font-weight:500; font-size:0.72rem; line-height:1.5; color:var(--text-dim)">© 2025 Agência AURA · Todos os direitos reservados</div>
+        </div>
+
+        <div class="scale-row">
+          <div class="scale-meta">
+            <div class="scale-name">CTA Button</div>
+            <div class="scale-specs">Sora 600 · 0.85rem · 0.02em</div>
+          </div>
+          <div class="scale-demo">
+            <span style="font-family:'Sora',sans-serif; font-weight:600; font-size:0.85rem; letter-spacing:0.02em; background:var(--accent); color:var(--bg); padding:10px 24px; border-radius:8px; display:inline-block">Fale conosco</span>
+          </div>
+        </div>
+
+        <div class="scale-row">
+          <div class="scale-meta">
+            <div class="scale-name">Nav Link</div>
+            <div class="scale-specs">DM Sans 500 · 0.875rem</div>
+          </div>
+          <div class="scale-demo" style="font-family:'DM Sans',sans-serif; font-weight:500; font-size:0.875rem; color:var(--text-muted)">Serviços &nbsp;&nbsp; Sobre &nbsp;&nbsp; Processo &nbsp;&nbsp; Portfólio</div>
+        </div>
+      </div>
+
+      <!-- Pairing Demo -->
+      <div class="pairing-demo">
+        <div class="pairing-label">● Exemplo de combinação em uso</div>
+        <h3>Experiências digitais que transformam negócios</h3>
+        <p>Combinamos estratégia, design e tecnologia para criar produtos digitais que não só funcionam — impressionam. Cada projeto é uma oportunidade de contar uma história nova, com cada pixel no lugar certo.</p>
+        <span class="pairing-cta">Iniciar projeto →</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 — USO -->
+  <section id="usage">
+    <div class="container">
+      <div class="section-num">04 — Diretrizes de Uso</div>
+      <h2 class="section-title">Como usar a marca</h2>
+      <p class="section-desc">Regras práticas para manter a consistência visual em qualquer touchpoint — do site às redes sociais.</p>
+
+      <div class="usage-grid">
+        <div class="usage-card">
+          <h4>🎨 Cor accent</h4>
+          <ul>
+            <li>Usar teal pra CTAs, links ativos e ícones de destaque</li>
+            <li>Máximo 20% da composição — menos é mais</li>
+            <li>Gradiente brand nos botões principais</li>
+            <li>Glow só em hovers e animações sutis</li>
+          </ul>
+        </div>
+        <div class="usage-card">
+          <h4>🔤 Tipografia</h4>
+          <ul>
+            <li>Sora <strong>apenas</strong> em headings, labels e CTAs</li>
+            <li>DM Sans pra todo o restante (body, nav, captions)</li>
+            <li>Nunca usar DM Sans bold em headings — Sora existe pra isso</li>
+            <li>Letter-spacing negativo (-0.02 a -0.04em) nos títulos grandes</li>
+          </ul>
+        </div>
+        <div class="usage-card">
+          <h4>📐 Espaçamento</h4>
+          <ul>
+            <li>Padding de seção: 120px vertical (80px mobile)</li>
+            <li>Container máximo: 1200px</li>
+            <li>Padding lateral: 24px mínimo</li>
+            <li>Espaço generoso — o vazio comunica sofisticação</li>
+          </ul>
+        </div>
+        <div class="usage-card">
+          <h4>✨ Animações</h4>
+          <ul>
+            <li>Fade-up no scroll (IntersectionObserver)</li>
+            <li>Transições: 0.3s ease padrão</li>
+            <li>Hover: translateY(-4px) + glow sutil</li>
+            <li>Nunca animar por animar — cada movimento tem propósito</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="do-dont">
+        <div class="do-card">
+          <h5>✓ Fazer</h5>
+          <p>Usar versão monocromática quando o fundo não comporta teal.<br>
+          Manter hierarquia clara: label → título → texto.<br>
+          Priorizar legibilidade sobre estética.<br>
+          Usar accent com intenção — pra guiar o olhar.</p>
+        </div>
+        <div class="dont-card">
+          <h5>✗ Não fazer</h5>
+          <p>Colocar logo teal sobre fundo teal.<br>
+          Usar mais de uma cor accent por tela.<br>
+          Misturar Sora no body text ou DM Sans em display.<br>
+          Encher de animações — minimalismo é sobre o que você tira.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="guide-footer">
+    <p>AURA<span>.</span> Brand Guide v1.0 — Criado com propósito, mantido com cuidado.</p>
+  </footer>
+
+  <!-- NAV active state -->
+  <script>
+    const tocLinks = document.querySelectorAll('.toc a');
+    const sections = document.querySelectorAll('section[id]');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          const active = document.querySelector(`.toc a[href="#${entry.target.id}"]`);
+          if (active) active.classList.add('active');
+        }
+      });
+    }, { threshold: 0.3 });
+
+    sections.forEach(s => observer.observe(s));
+  </script>
+</body>
+</html>
